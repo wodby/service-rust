@@ -9,10 +9,10 @@ labels:
 options:
 - version: '1'
   default: true
-  tag: 1-r4
-  digest: sha256:c847c51fb3b59b190ccedb9226d0e1689373c81ed985cc1a3db8d128bc3c26d5
-  devTag: 1-dev-r4
-  devDigest: sha256:0973b21e866ae20c1a19707bb71cd9b439dc47f618dcca1818162ca3106759d1
+  tag: 1-r5
+  digest: sha256:35d42ca2af43881fe295cf5ac66e8ef74eda402e9c2e69f67508f6928c23bff4
+  devTag: 1-dev-r5
+  devDigest: sha256:fc810279ea3d577b2d6885daaf3f2e910912150891a8134b808c60b4102e1981
 endpoints:
 - name: rust
   ports:
